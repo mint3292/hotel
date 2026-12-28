@@ -4,7 +4,7 @@
    ===================================== */
 
 // Apps Script 웹 앱 배포 후 주소 입력
-const API_URL = "https://script.google.com/a/macros/goedu.kr/s/AKfycbx-MspMGZI_LP2YFBe0DZ7-7rrkfCyECoMl3Ev5zUM_s9t8dYUm6yjZ5iRFteJ-sunA/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzcOt5JfJe-OrLecuzPKPiiNfVIeuOsvts17oolrVU8AiU5wZTJqXE8z4uOODXZnsCi/exec";
 
 // 객실별 가격 (프로젝트용 가정)
 const rooms = {
