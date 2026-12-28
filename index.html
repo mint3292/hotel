@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="가평 백둔계곡에서 즐기는 프리미엄 자연 휴양 펜션">
+  <title>THE VALLEY | 가평 프리미엄 펜션</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">THE VALLEY<span>.</span></a>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#rooms">ROOMS</a>
+    <a href="#guide">GUIDE</a>
+    <a href="#location">LOCATION</a>
+  </nav>
+  <a href="#reservation" class="header-btn">예약하기</a>
+  <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기">☰</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">GAPYEONG · BAEKDUN VALLEY</p>
+      <h1>Escape to<br>Nature.</h1>
+      <p class="hero-desc">
+        자연 속에서 만나는 특별한 하루.<br>
+        계곡과 숲이 함께하는 프라이빗한 휴식.
+      </p>
+      <a href="#rooms" class="main-btn">객실 둘러보기 <span>→</span></a>
+    </div>
+    <div class="hero-bottom">A PRIVATE STAY IN GAPYEONG</div>
+  </section>
+
+  <section class="intro section" id="about">
+    <p class="eyebrow dark">ABOUT THE VALLEY</p>
+    <h2>일상에서 벗어나<br>자연에 머무는 시간</h2>
+    <p class="intro-text">
+      경기도 가평군 북면 백둔리.<br>
+      아름다운 계곡과 산으로 둘러싸인 공간에서
+      소중한 사람들과 특별한 추억을 만들어 보세요.
+    </p>
+    <div class="feature-grid">
+      <div class="feature">
+        <span>01</span>
+        <h3>Nature</h3>
+        <p>백둔계곡과 함께하는 자연 휴식</p>
+      </div>
+      <div class="feature">
+        <span>02</span>
+        <h3>Private Stay</h3>
+        <p>편안하고 아늑한 객실 공간</p>
+      </div>
+      <div class="feature">
+        <span>03</span>
+        <h3>Camping</h3>
+        <p>색다른 경험을 제공하는 카라반</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rooms section" id="rooms">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark">ACCOMMODATION</p>
+        <h2>Our Rooms</h2>
+      </div>
+      <p>나에게 맞는 특별한 휴식 공간을 선택하세요.</p>
+    </div>
+
+    <div class="room-grid" id="roomGrid">
+      <article class="room-card">
+        <div class="room-image room-img-1">
+          <span class="room-tag">ROOM 01–08</span>
+        </div>
+        <div class="room-info">
+          <h3>Premium Room</h3>
+          <p>편안한 휴식을 위한 일반 객실</p>
+          <div class="room-bottom">
+            <span>최대 정원 확인 필요</span>
+            <strong>140,000원~</strong>
+          </div>
+          <button class="room-select" data-room="일반 객실 1">예약하기 →</button>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-image room-img-2">
+          <span class="room-tag">CARAVAN 01</span>
+        </div>
+        <div class="room-info">
+          <h3>Nature Caravan</h3>
+          <p>자연 속에서 즐기는 특별한 캠핑</p>
+          <div class="room-bottom">
+            <span>최대 정원 확인 필요</span>
+            <strong>130,000원~</strong>
+          </div>
+          <button class="room-select" data-room="카라반">예약하기 →</button>
+        </div>
+      </article>
+    </div>
+    <p class="notice">※ 표시된 가격은 프로젝트용 기본 가정입니다. 실제 판매 가격과 객실별 정원은 확인 후 수정해야 합니다.</p>
+  </section>
+
+  <section class="banner">
+    <div>
+      <p class="eyebrow">SPECIAL MOMENT</p>
+      <h2>Stay Close to Nature.</h2>
+      <p>계곡의 풍경과 함께하는 여유로운 하루.</p>
+    </div>
+  </section>
+
+  <section class="guide section" id="guide">
+    <p class="eyebrow dark">INFORMATION</p>
+    <h2>Stay Guide</h2>
+    <div class="guide-grid">
+      <div class="guide-item">
+        <span>CHECK-IN</span>
+        <h3>15:00</h3>
+        <p>입실 시간</p>
+      </div>
+      <div class="guide-item">
+        <span>CHECK-OUT</span>
+        <h3>11:00</h3>
+        <p>퇴실 시간</p>
+      </div>
+      <div class="guide-item">
+        <span>FACILITY</span>
+        <h3>BBQ</h3>
+        <p>바비큐 시설</p>
+      </div>
+    </div>
+    <p class="notice">※ 체크인·체크아웃 시간과 바비큐 이용 조건은 실제 운영 기준 확인 후 확정해야 합니다.</p>
+  </section>
+
+  <section class="reservation section" id="reservation">
+    <p class="eyebrow">BOOK YOUR STAY</p>
+    <h2>Reservation</h2>
+    <p class="reservation-desc">원하는 객실과 날짜를 선택해 예약을 신청하세요.</p>
+
+    <form id="bookingForm">
+      <div class="form-grid">
+        <label>
+          객실 선택
+          <select id="room" required>
+            <option value="">객실을 선택하세요</option>
+            <option value="일반 객실 1">일반 객실 1</option>
+            <option value="일반 객실 2">일반 객실 2</option>
+            <option value="일반 객실 3">일반 객실 3</option>
+            <option value="일반 객실 4">일반 객실 4</option>
+            <option value="일반 객실 5">일반 객실 5</option>
+            <option value="일반 객실 6">일반 객실 6</option>
+            <option value="일반 객실 7">일반 객실 7</option>
+            <option value="일반 객실 8">일반 객실 8</option>
+            <option value="카라반">카라반</option>
+          </select>
+        </label>
+        <label>
+          예약 인원
+          <input type="number" id="guests" min="1" max="20" value="2" required>
+        </label>
+        <label>
+          체크인
+          <input type="date" id="checkin" required>
+        </label>
+        <label>
+          체크아웃
+          <input type="date" id="checkout" required>
+        </label>
+        <label>
+          예약자 이름
+          <input type="text" id="name" maxlength="30" required placeholder="이름">
+        </label>
+        <label>
+          연락처 뒤 4자리
+          <input type="text" id="phoneLast4" inputmode="numeric"
+            pattern="[0-9]{4}" maxlength="4" required placeholder="숫자 4자리">
+        </label>
+      </div>
+
+      <label class="full-label">
+        요청 사항 (선택)
+        <textarea id="memo" maxlength="300" placeholder="전달할 내용이 있다면 작성해 주세요."></textarea>
+      </label>
+
+      <div class="price-preview">
+        <span>예상 숙박 금액</span>
+        <strong id="totalPrice">날짜와 객실을 선택하세요</strong>
+      </div>
+
+      <label class="agree">
+        <input type="checkbox" id="privacyAgree" required>
+        예약 접수에 필요한 개인정보 수집 및 이용에 동의합니다.
+      </label>
+
+      <button type="submit" class="submit-btn" id="submitBtn">예약 신청하기</button>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </form>
+  </section>
+
+  <section class="lookup section">
+    <p class="eyebrow dark">BOOKING CHECK</p>
+    <h2>예약 조회</h2>
+    <p>예약번호와 연락처 뒤 4자리로 예약을 확인할 수 있습니다.</p>
+    <form id="lookupForm">
+      <label>
+        예약번호
+        <input type="text" id="lookupNumber" placeholder="RSV-날짜-000" required>
+      </label>
+      <label>
+        연락처 뒤 4자리
+        <input type="text" id="lookupLast4" maxlength="4"
+          inputmode="numeric" pattern="[0-9]{4}" required>
+      </label>
+      <button class="submit-btn" type="submit">예약 조회하기</button>
+    </form>
+    <div id="lookupResult" class="lookup-result" aria-live="polite"></div>
+  </section>
+
+  <section class="location section" id="location">
+    <p class="eyebrow dark">LOCATION</p>
+    <h2>Find Us</h2>
+    <p>경기도 가평군 북면 백둔리</p>
+    <a href="https://map.naver.com/p/search/가평군%20북면%20백둔리"
+       target="_blank" rel="noopener" class="map-btn">네이버 지도에서 위치 확인 →</a>
+    <p class="notice">※ 정확한 도로명 주소는 매물 확인 후 입력해야 합니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="#" class="logo">THE VALLEY<span>.</span></a>
+  <p>GAPYEONG · BAEKDUN VALLEY</p>
+  <p>본 홈페이지는 펜션 인수 모의 프로젝트를 위해 제작되었습니다.</p>
+  <small>© 2026 THE VALLEY. PROJECT WEBSITE.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
